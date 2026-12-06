@@ -53,6 +53,7 @@ adapt_new_options() {
   "WATCHDOG_VERBOSE"
   "WEBAUTHN_ONLY_TRUSTED_VENDORS"
   "SPAMHAUS_DQS_KEY"
+  "ENABLE_BSNREP"
   "SKIP_UNBOUND_HEALTHCHECK"
   "DISABLE_NETFILTER_ISOLATION_RULE"
   "HTTP_REDIRECT"
@@ -254,6 +255,12 @@ adapt_new_options() {
             echo '# If empty, it will completely disable Spamhaus blocklists if it detects that you are running on a server using a blocked AS.' >> mailcow.conf
             echo '# Otherwise it will work as usual.' >> mailcow.conf
             echo 'SPAMHAUS_DQS_KEY=' >> mailcow.conf
+            ;;
+        ENABLE_BSNREP)
+            echo '# BSNSoft domain reputation for the From domain (BSNREP) - y/n' >> mailcow.conf
+            echo '# Optional: Free for 100 queries per hour and IP without an account, more with a free registration.' >> mailcow.conf
+            echo '# See https://dnsbl.bsnsoft-hostings.de/' >> mailcow.conf
+            echo 'ENABLE_BSNREP=n' >> mailcow.conf
             ;;
         WATCHDOG_VERBOSE)
             echo '# Enable watchdog verbose logging' >> mailcow.conf

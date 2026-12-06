@@ -448,6 +448,11 @@ WEBAUTHN_ONLY_TRUSTED_VENDORS=n
 # Otherwise it will work normally.
 SPAMHAUS_DQS_KEY=
 
+# BSNSoft domain reputation for the From domain (BSNREP) - y/n
+# Optional: Free for 100 queries per hour and IP without an account, more with a free registration.
+# See https://dnsbl.bsnsoft-hostings.de/
+ENABLE_BSNREP=n
+
 # IPv6 Controller Section
 # This variable controls the usage of IPv6 within mailcow.
 # Can either be true or false | Defaults to true
